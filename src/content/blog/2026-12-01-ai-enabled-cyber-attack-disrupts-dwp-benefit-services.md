@@ -14,7 +14,7 @@ sources:
 aiAssisted: true
 linkedin: "An AI-enabled cyber attack has locked Universal Credit, pension, and PIP claimants out of DWP systems for four consecutive days.\n\nThe Prime Minister confirmed the breach has crippled parts of the Department for Work and Pensions' IT infrastructure. While the specific technical methods used are not yet public, the involvement of AI suggests attackers may be using automated tools for social engineering or credential exploitation.\n\nThis incident shows how automated attacks can move from simple data theft to the total disruption of essential public services. For security teams, it marks a shift in how large-scale infrastructure must be defended against high-precision, automated threats.\n\n→ Implement multi-factor authentication to counter automated credential attacks.\n→ Adopt behaviour-based monitoring to detect unusual activity from AI tools.\n→ Train staff to recognise sophisticated, AI-generated phishing attempts.\n\nRead the full analysis here."
 linkedinHashtags: ["CyberSecurity", "UKGovernment", "ArtificialIntelligence", "InfoSec"]
-draft: true
+draft: false
 ---
 The UK government has confirmed that a cyber attack on the Department for Work and Pensions (DWP) was enabled by artificial intelligence (AI). Prime Minister Andy Burnham informed MPs that the breach has crippled parts of the department's IT systems, causing significant disruption to essential services.
 
