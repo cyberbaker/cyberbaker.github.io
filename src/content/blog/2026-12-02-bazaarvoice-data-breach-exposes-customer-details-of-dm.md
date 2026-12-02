@@ -11,7 +11,7 @@ sources:
 aiAssisted: true
 linkedin: "Hackers accessed the systems of software provider Bazaarvoice to steal customer names and email addresses.\n\nWhile the German retailer dm was not directly attacked, the data of its customers was compromised because dm uses Bazaarvoice to manage product reviews. This is a supply chain attack, where hackers target a third-party service to reach multiple large organisations at once.\n\nThis matters because stolen names and email addresses are often used to create convincing phishing scams. Even if a company you trust has secure internal systems, your data may be held by a partner with different security standards.\n\n→ Treat unexpected emails or texts asking for personal details with caution.\n→ Never share passwords or payment information via email.\n→ Monitor your bank statements for any unauthorised transactions.\n\nRead the full article for more details."
 linkedinHashtags: ["DataBreach", "CyberSecurity", "Privacy", "SupplyChain"]
-draft: true
+draft: false
 ---
 Customers of the German drugstore retailer dm have been notified that their personal details were exposed during a data breach at Bazaarvoice. Bazaarvoice is a third-party service provider that helps retailers manage product reviews, ratings, and photos.
 
