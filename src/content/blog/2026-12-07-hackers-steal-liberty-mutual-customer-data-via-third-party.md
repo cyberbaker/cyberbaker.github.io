@@ -11,7 +11,7 @@ sources:
 aiAssisted: true
 linkedin: "Hackers have stolen 257,063 photographs of customers' homes, including views of interiors and roofs, during a data breach.\n\nA group known as Redwire targeted a third-party vendor used by the American insurer Liberty Mutual to process photos for home insurance claims. This allowed them to access sensitive personal details and property images without attacking the insurer's main systems directly.\n\nThis incident shows that your data is often held by more than just the company you do business with. Even if a large organisation has strong security, a smaller partner they use can become a way for attackers to reach your information.\n\n→ Verify any breach notifications by contacting the company through official channels.\n→ Use multi-factor authentication to protect your accounts.\n→ Report suspicious emails to report@phishing.gov.uk.\n\nRead the full article here."
 linkedinHashtags: ["DataBreach", "CyberSecurity", "Privacy", "InfoSec"]
-draft: true
+draft: false
 ---
 Customers of the American insurer Liberty Mutual have received emails from a group of hackers claiming that their private information and photographs of their homes have been stolen. The attackers, known as Redwire, claim to have published 47 GB of stolen data on a dark web extortion site (a hidden part of the internet used by criminals to trade stolen information).
 
