@@ -11,7 +11,7 @@ sources:
 aiAssisted: true
 linkedin: "The East Midlands Ambulance Service is investigating a data breach following a cybersecurity incident in December.\n\nWhile 999 calls and patient transport services have continued to operate without interruption, the organisation is still determining what information was accessed. The investigation is ongoing, and it is not yet known if patient or staff data was stolen.\n\nFor those using the service, the risk is not a disruption to medical care, but the potential for identity theft or fraud if personal details are compromised. Even when frontline services remain functional, administrative data can still be at risk.\n\n→ Monitor your bank statements for any unauthorised transactions.\n→ Be cautious of unexpected emails, texts, or calls asking for personal details.\n→ Use multi-factor authentication on your important accounts.\n\nRead the full article for more details."
 linkedinHashtags: ["CyberSecurity", "DataBreach", "EastMidlands", "PublicHealth"]
-draft: true
+draft: false
 ---
 The East Midlands Ambulance Service (EMAS) is investigating a data breach following a cybersecurity incident that took place earlier in December. While the service has confirmed the breach, it has not yet disclosed how many people are affected or whether specific pieces of personal information were stolen.
 
