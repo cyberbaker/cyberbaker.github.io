@@ -17,7 +17,7 @@ sources:
 aiAssisted: true
 linkedin: "Stolen National Insurance numbers and account balances have been leaked following a cyber-attack on Hargreaves Lansdown.\n\nAn unauthorised party accessed sensitive customer data, including names and dates of birth. While the company says money and investments are safe, the theft of static personal details creates a long-term risk of identity fraud and targeted scams.\n\nThis information is difficult to change and can be used by criminals to impersonate you or craft convincing phishing messages for years to come.\n\n→ Enable two-factor authentication on your financial accounts\n→ Monitor your bank statements and credit reports for unusual activity\n→ Change any passwords that you reuse across different websites\n\nRead the full article for more details."
 linkedinHashtags: ["DataBreach", "IdentityTheft", "HargreavesLansdown", "CyberSecurityUK"]
-draft: true
+draft: false 
 ---
 Tracey Norton from Lincoln said she felt "very exposed" after learning her personal data had been stolen. She is one of many customers of the Bristol-based investment platform Hargreaves Lansdown who are dealing with the fallout of a cyber-attack.
 
