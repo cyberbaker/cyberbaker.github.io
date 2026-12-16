@@ -11,7 +11,7 @@ sources:
 aiAssisted: true
 linkedin: "An attacker can gain full control of a Microsoft 365 account in as little as 18 seconds.\n\nResearchers have identified a new phishing kit named Hostile Harbor. It uses an automated process to intercept authentication tokens, allowing attackers to bypass standard multi-factor authentication. This kit has already been used to take over thousands of accounts across hundreds of different organisations.\n\nFor business owners, this means that simply approving a notification on a mobile phone may not be enough to stop a breach. Once inside, attackers can access sensitive files, impersonate staff, and create rules to hide their activity from your inbox.\n\n→ Use phishing-resistant MFA, such as physical security keys.\n→ Limit the ability for users to grant permissions to new third-party applications.\n→ Monitor for unexpected new device registrations or suspicious inbox rules.\n\nRead the full article for more details."
 linkedinHashtags: ["Microsoft365", "Phishing", "CyberSecurity", "BusinessSecurity"]
-draft: true
+draft: false
 ---
 An attacker can gain full control of a Microsoft 365 account in as little as 18 seconds. This speed is possible because a new automated system can hijack the very security measures intended to protect users.
 
