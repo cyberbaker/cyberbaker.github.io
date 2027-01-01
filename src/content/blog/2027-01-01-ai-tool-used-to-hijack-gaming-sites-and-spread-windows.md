@@ -11,7 +11,7 @@ sources:
 aiAssisted: true
 linkedin: "An attacker used an AI agent to change over 120,000 web pages to distribute malware.\n\nA Russian-speaking operator hijacked five gaming and software download sites, including Vimm’s Lair and Windows10Download. By using an AI tool, the attacker was able to automate the process of finding vulnerabilities and replacing legitimate download links with malicious installers.\n\nThis matters because the malware is designed to look like the files you expect to find, such as game mods or ROMs. If you run these files, you could install a bot that gives a remote attacker control over your Windows computer.\n\n→ Check file extensions to ensure you are not downloading unexpected .exe files inside .zip folders.\n→ Run a full system scan if you have recently used these specific websites.\n→ Keep your antivirus software active to detect known malicious loaders.\n\nRead the full article for more details."
 linkedinHashtags: ["CyberSecurity", "Malware", "ArtificialIntelligence", "WindowsSecurity"]
-draft: true
+draft: false
 ---
 A Russian-language operator recently hijacked five gaming and software download websites to distribute Windows malware. The attacker used an AI-driven tool to carry out the campaign, changing tens of thousands of web pages to redirect users to malicious files.
 
